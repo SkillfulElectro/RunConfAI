@@ -11,7 +11,7 @@ MODEL_PATH="${MODEL_PATH:-./Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf}"
 BACKEND_DIR="${BACKEND_DIR:-$HOME/.lmstudio/extensions/backends/llama.cpp-linux-x86_64-nvidia-cuda12-avx2-2.86.1}"
 CUDA_VENDOR_DIR="${CUDA_VENDOR_DIR:-$HOME/.lmstudio/extensions/backends/vendor/linux-llama-cuda12-vendor-v1}"
 PORT="${PORT:-8080}"
-THREADS="${THREADS:-6}"
+THREADS="${THREADS:-6}" # P-Cores Count
 THREADS_BATCH="${THREADS_BATCH:-6}"
 
 if [[ ! -f "$MODEL_PATH" ]]; then
