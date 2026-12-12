@@ -18,3 +18,10 @@ MODEL_PATH="/path/to/model.gguf" ./run.sh 2752
 # Enable CUDA graphs with a smaller MoE cache
 GRAPHS=1 MODEL_PATH="/path/to/model.gguf" ./run.sh 2368
 ```
+## Results on Reference Hardware
+
+    Hardware: RTX 4060 Mobile (8GB VRAM) | 16GB RAM | i7 12th Gen H
+
+    Context Size: 128,000 (q8_0 KV cache)
+
+    Generation Speed: ~61 tk/s
